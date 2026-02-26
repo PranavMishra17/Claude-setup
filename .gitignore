@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Environment files — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project-specific generated files
+tasks/
+data/
+
+# Keep .claude config tracked (agents, commands, settings)
+# Keep CLAUDE.md tracked
+# .git/commits/ is inside .git so it's never tracked by git — that's intentional
